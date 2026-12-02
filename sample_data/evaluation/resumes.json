@@ -1,0 +1,239 @@
+[
+  {
+    "id": "R01",
+    "text": "Projects:\nPrepared monthly sales dashboards using Excel, SQL and Power BI.",
+    "skills": [
+      "excel",
+      "sql",
+      "power bi"
+    ],
+    "primary_role": "Data Analyst",
+    "alternate_role": "Business Intelligence Analyst"
+  },
+  {
+    "id": "R02",
+    "text": "Projects:\nBuilt predictive classifiers using Python, sklearn and Git.",
+    "skills": [
+      "python",
+      "scikit-learn",
+      "git"
+    ],
+    "primary_role": "Machine Learning Engineer",
+    "alternate_role": "Data Scientist"
+  },
+  {
+    "id": "R03",
+    "text": "Projects:\nClassified customer messages using natural language processing, Python and transformers.",
+    "skills": [
+      "nlp",
+      "python",
+      "transformers"
+    ],
+    "primary_role": "NLP Engineer",
+    "alternate_role": "Generative AI Engineer"
+  },
+  {
+    "id": "R04",
+    "text": "Projects:\nCreated responsive browser interfaces with HTML, CSS and JS.",
+    "skills": [
+      "html",
+      "css",
+      "javascript"
+    ],
+    "primary_role": "Frontend Developer",
+    "alternate_role": "Full Stack Developer"
+  },
+  {
+    "id": "R05",
+    "text": "Projects:\nProgrammed STM32 firmware in C with UART and SPI.",
+    "skills": [
+      "stm32",
+      "c",
+      "uart",
+      "spi"
+    ],
+    "primary_role": "Embedded Systems Engineer",
+    "alternate_role": "Electronics Engineer"
+  },
+  {
+    "id": "R06",
+    "text": "Projects:\nConnected ESP32 sensors through MQTT and Arduino.",
+    "skills": [
+      "esp32",
+      "sensors",
+      "mqtt",
+      "arduino"
+    ],
+    "primary_role": "IoT Developer",
+    "alternate_role": "Embedded Systems Engineer"
+  },
+  {
+    "id": "R07",
+    "text": "Projects:\nChecked beam loads using ETABS and STAAD.Pro.",
+    "skills": [
+      "etabs",
+      "staad.pro"
+    ],
+    "primary_role": "Structural Engineer",
+    "alternate_role": "Civil Engineer"
+  },
+  {
+    "id": "R08",
+    "text": "Projects:\nPrepared material takeoffs and cost estimation sheets in Excel.",
+    "skills": [
+      "cost estimation",
+      "excel"
+    ],
+    "primary_role": "Quantity Surveyor",
+    "alternate_role": "Civil Engineer"
+  },
+  {
+    "id": "R09",
+    "text": "Projects:\nAutomated releases with Jenkins, Docker and Kubernetes.",
+    "skills": [
+      "jenkins",
+      "docker",
+      "kubernetes"
+    ],
+    "primary_role": "DevOps Engineer",
+    "alternate_role": "Cloud Engineer"
+  },
+  {
+    "id": "R10",
+    "text": "Projects:\nConfigured routing and switching on TCP/IP networks.",
+    "skills": [
+      "routing",
+      "switching",
+      "tcp/ip"
+    ],
+    "primary_role": "Network Engineer",
+    "alternate_role": "Technical Support Engineer"
+  },
+  {
+    "id": "R11",
+    "text": "Projects:\nCreated a phone application with Flutter and Dart.",
+    "skills": [
+      "flutter",
+      "dart"
+    ],
+    "primary_role": "Mobile App Developer",
+    "alternate_role": "Software Developer"
+  },
+  {
+    "id": "R12",
+    "text": "Projects:\nImplemented spectral filters in MATLAB and Simulink.",
+    "skills": [
+      "matlab",
+      "simulink"
+    ],
+    "primary_role": "DSP Engineer",
+    "alternate_role": "Research Engineer"
+  },
+  {
+    "id": "R13",
+    "text": "Projects:\nMapped land parcels using QGIS and surveying records.",
+    "skills": [
+      "qgis",
+      "surveying"
+    ],
+    "primary_role": "GIS Analyst",
+    "alternate_role": "Civil Engineer"
+  },
+  {
+    "id": "R14",
+    "text": "Projects:\nAutomated browser testing using Selenium and Python.",
+    "skills": [
+      "testing",
+      "selenium",
+      "python"
+    ],
+    "primary_role": "QA Engineer",
+    "alternate_role": "Software Developer"
+  },
+  {
+    "id": "R15",
+    "text": "Projects:\nProcessed camera images with OpenCV and PyTorch.",
+    "skills": [
+      "opencv",
+      "pytorch"
+    ],
+    "primary_role": "Computer Vision Engineer",
+    "alternate_role": "AI Engineer"
+  },
+  {
+    "id": "R16",
+    "text": "Projects:\nTracked deadlines, planning and teamwork using Excel.",
+    "skills": [
+      "planning",
+      "teamwork",
+      "excel"
+    ],
+    "primary_role": "Project Coordinator",
+    "alternate_role": "Business Analyst"
+  },
+  {
+    "id": "R17",
+    "text": "Projects:\nManaged backups in PostgreSQL and MySQL.",
+    "skills": [
+      "postgresql",
+      "mysql"
+    ],
+    "primary_role": "Database Administrator",
+    "alternate_role": "Data Engineer"
+  },
+  {
+    "id": "R18",
+    "text": "Projects:\nBuilt a mobile robot with ROS, Arduino and C++.",
+    "skills": [
+      "ros",
+      "arduino",
+      "c++"
+    ],
+    "primary_role": "Robotics Engineer",
+    "alternate_role": "Embedded Systems Engineer"
+  },
+  {
+    "id": "R19",
+    "text": "Projects:\nModeled mechanical parts in SolidWorks and Fusion 360.",
+    "skills": [
+      "solidworks",
+      "fusion 360"
+    ],
+    "primary_role": "Mechanical Design Engineer",
+    "alternate_role": "Electrical Engineer"
+  },
+  {
+    "id": "R20",
+    "text": "Projects:\nReviewed SIEM alerts on Linux systems.",
+    "skills": [
+      "siem",
+      "linux"
+    ],
+    "primary_role": "Cybersecurity Analyst",
+    "alternate_role": "Cloud Security Engineer"
+  },
+  {
+    "id": "R21",
+    "text": "Projects:\nOrganized a college event without technical responsibilities.",
+    "skills": [],
+    "primary_role": "",
+    "alternate_role": ""
+  },
+  {
+    "id": "R22",
+    "text": "Projects:\nNo experience with Python or SQL.",
+    "skills": [],
+    "primary_role": "",
+    "alternate_role": ""
+  },
+  {
+    "id": "R23",
+    "text": "Projects:\nWorked with Rust and Go.",
+    "skills": [
+      "rust",
+      "go"
+    ],
+    "primary_role": "",
+    "alternate_role": ""
+  }
+]

@@ -1,0 +1,9 @@
+id,expected_missing,actual_missing,expected_required,actual_required,exact_gap
+J01,python,python,excel;sql;python;power bi,excel;power bi;python;sql,True
+J02,i2c,i2c,c;stm32;uart;i2c,c;i2c;stm32;uart,True
+J03,react,react,html;css;react,css;html;react,True
+J04,terraform,terraform,docker;kubernetes;terraform,docker;kubernetes;terraform,True
+J05,revit,revit,etabs;revit,etabs;revit,True
+J06,python;sql,python;sql,python;sql,python;sql,True
+J07,,,python;git,git;python,True
+J08,,,rust;go,,True

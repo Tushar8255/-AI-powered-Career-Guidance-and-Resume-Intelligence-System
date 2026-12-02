@@ -1,0 +1,4 @@
+Job Title: Junior Embedded Systems Engineer
+Required skills: C, C++, STM32, RTOS, UART, SPI, I2C, embedded systems
+Preferred: ESP32, Arduino, Git
+Responsibilities: Develop firmware and test microcontroller interfaces.

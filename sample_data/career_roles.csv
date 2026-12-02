@@ -1,0 +1,47 @@
+role,description,skills
+Data Scientist,"Analyze data, build predictive models, communicate insights and use statistical methods",python;statistics;machine learning;pandas;numpy;sql
+Machine Learning Engineer,Develop deploy and maintain machine learning models and pipelines,python;machine learning;scikit-learn;tensorflow;pytorch;git
+Data Analyst,"Prepare datasets, create reports, dashboards and business insights",sql;excel;python;pandas;power bi;tableau;data analysis
+NLP Engineer,"Build language processing systems, text classification and information extraction",python;nlp;machine learning;deep learning;transformers
+Software Developer,Design implement test and maintain software applications,python;java;c++;sql;git;problem solving
+Cloud Engineer,"Build and manage cloud infrastructure, automation and deployment systems",aws;azure;linux;docker;networking
+AI Engineer,Build intelligent applications and predictive systems,python;machine learning;deep learning;pytorch;generative ai
+Computer Vision Engineer,Develop image recognition and visual inspection systems,python;computer vision;deep learning;opencv;pytorch
+Data Engineer,Build data pipelines and warehouses,python;sql;spark;airflow;postgresql
+Business Intelligence Analyst,Build dashboards and business reporting,sql;power bi;tableau;excel;data visualization
+Python Developer,Develop Python services and applications,python;django;flask;fastapi;git
+Java Developer,Develop enterprise Java applications,java;spring boot;sql;git;testing
+Frontend Developer,Build accessible web interfaces,html;css;javascript;typescript;react
+Backend Developer,Build server APIs and database services,python;node.js;rest api;postgresql;docker
+Full Stack Developer,Build end to end web applications,html;css;javascript;react;node.js;mongodb
+Mobile App Developer,Build mobile applications,java;kotlin;flutter;dart;rest api
+QA Engineer,Test software and automate quality checks,testing;selenium;python;git;sql
+DevOps Engineer,Automate deployment and infrastructure,linux;docker;kubernetes;jenkins;terraform
+Site Reliability Engineer,Maintain reliable production services,linux;python;kubernetes;monitoring;networking
+Cybersecurity Analyst,Investigate security alerts and threats,cybersecurity;networking;linux;siem;python
+Network Engineer,Configure and troubleshoot networks,networking;tcp/ip;routing;switching;linux
+Database Administrator,Maintain database reliability and backups,sql;postgresql;mysql;database administration;linux
+Embedded Systems Engineer,Develop firmware for electronic devices,c;c++;embedded systems;stm32;rtos;uart;spi;i2c
+IoT Developer,Connect sensors and devices to cloud services,esp32;arduino;iot;mqtt;sensors;python
+Robotics Engineer,Develop robotic control and perception systems,robotics;c++;python;ros;arduino;control systems
+Electronics Engineer,Design electronic circuits and hardware,electronics;pcb design;matlab;microcontrollers;sensors
+VLSI Engineer,Design and verify digital integrated circuits,verilog;vhdl;fpga;digital electronics;systemverilog
+FPGA Engineer,Implement digital logic on programmable hardware,fpga;verilog;vhdl;digital electronics;testing
+DSP Engineer,Develop digital signal processing algorithms,digital signal processing;signal processing;matlab;c++;simulink
+Telecom Engineer,Design communication networks and radio systems,networking;rf engineering;signal processing;matlab;telecommunications
+Automation Engineer,Automate industrial equipment and processes,plc;scada;control systems;sensors;automation
+Electrical Engineer,Design electrical power and control systems,electrical engineering;power systems;autocad;matlab;control systems
+Mechanical Design Engineer,Design mechanical components and assemblies,solidworks;fusion 360;autocad;cad;mechanical design
+Civil Engineer,Plan and execute infrastructure construction,autocad;surveying;estimation;civil engineering;project management
+Site Engineer,Supervise construction and site quality,civil engineering;surveying;estimation;site supervision;autocad
+Structural Engineer,Analyze and design building structures,staad.pro;etabs;structural analysis;revit;civil engineering
+Quantity Surveyor,Estimate construction quantities and costs,quantity surveying;estimation;excel;autocad;cost estimation
+BIM Engineer,Develop building information models,revit;autocad;bim;navisworks;civil engineering
+Business Analyst,Analyze business requirements and processes,business analysis;excel;sql;communication;data analysis
+Project Coordinator,Coordinate schedules and project deliverables,project management;excel;communication;teamwork;planning
+Product Analyst,Analyze product usage and experiments,sql;statistics;data analysis;python;tableau
+Technical Support Engineer,Troubleshoot technical systems and customer issues,linux;networking;communication;problem solving;testing
+Cloud Security Engineer,Secure cloud infrastructure and access,aws;azure;cybersecurity;iam;networking
+Generative AI Engineer,Build language model applications and retrieval systems,python;generative ai;prompt engineering;nlp;rag
+Research Engineer,Prototype and evaluate engineering algorithms,python;matlab;statistics;machine learning;research
+GIS Analyst,Analyze geographic and spatial data,gis;qgis;surveying;python;data analysis

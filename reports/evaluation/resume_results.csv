@@ -1,0 +1,24 @@
+id,expected_skills,actual_skills,tp,fp,fn,primary_role,rank,top5,elapsed_ms
+R01,excel;sql;power bi,excel;power bi;sql,3,0,0,Data Analyst,2,Business Intelligence Analyst;Data Analyst;Business Analyst;Electrical Engineer;Project Coordinator,43.504
+R02,python;scikit-learn;git,git;python;scikit-learn,3,0,0,Machine Learning Engineer,2,Python Developer;Machine Learning Engineer;QA Engineer;Software Developer;AI Engineer,7.31
+R03,nlp;python;transformers,nlp;python;transformers,3,0,0,NLP Engineer,1,NLP Engineer;Generative AI Engineer;DSP Engineer;Technical Support Engineer;Python Developer,8.862
+R04,html;css;javascript,css;html;javascript,3,0,0,Frontend Developer,1,Frontend Developer;Full Stack Developer;AI Engineer;Automation Engineer;BIM Engineer,6.775
+R05,stm32;c;uart;spi,c;spi;stm32;uart,4,0,0,Embedded Systems Engineer,1,Embedded Systems Engineer;AI Engineer;Automation Engineer;BIM Engineer;Backend Developer,7.868
+R06,esp32;sensors;mqtt;arduino,arduino;esp32;mqtt;sensors,4,0,0,IoT Developer,1,IoT Developer;Robotics Engineer;Automation Engineer;Electronics Engineer;AI Engineer,7.424
+R07,etabs;staad.pro,etabs;staad.pro,2,0,0,Structural Engineer,1,Structural Engineer;AI Engineer;Automation Engineer;BIM Engineer;Backend Developer,7.952
+R08,cost estimation;excel,cost estimation;estimation;excel,2,1,0,Quantity Surveyor,1,Quantity Surveyor;Civil Engineer;Site Engineer;Business Intelligence Analyst;Business Analyst,7.066
+R09,jenkins;docker;kubernetes,docker;jenkins;kubernetes,3,0,0,DevOps Engineer,1,DevOps Engineer;Site Reliability Engineer;Backend Developer;Cloud Engineer;AI Engineer,8.937
+R10,routing;switching;tcp/ip,routing;switching;tcp/ip,3,0,0,Network Engineer,1,Network Engineer;Telecom Engineer;AI Engineer;Automation Engineer;BIM Engineer,6.885
+R11,flutter;dart,dart;flutter,2,0,0,Mobile App Developer,1,Mobile App Developer;AI Engineer;Automation Engineer;BIM Engineer;Backend Developer,7.284
+R12,matlab;simulink,matlab;simulink,2,0,0,DSP Engineer,1,DSP Engineer;Research Engineer;Electronics Engineer;Telecom Engineer;Electrical Engineer,8.033
+R13,qgis;surveying,qgis;surveying,2,0,0,GIS Analyst,1,GIS Analyst;Civil Engineer;Site Engineer;Quantity Surveyor;AI Engineer,8.682
+R14,testing;selenium;python,python;selenium;testing,3,0,0,QA Engineer,1,QA Engineer;Java Developer;Technical Support Engineer;FPGA Engineer;Python Developer,8.506
+R15,opencv;pytorch,opencv;pytorch,2,0,0,Computer Vision Engineer,1,Computer Vision Engineer;AI Engineer;Machine Learning Engineer;Automation Engineer;BIM Engineer,7.041
+R16,planning;teamwork;excel,excel;planning;teamwork,3,0,0,Project Coordinator,1,Project Coordinator;Business Intelligence Analyst;Business Analyst;Quantity Surveyor;Data Analyst,6.962
+R17,postgresql;mysql,mysql;postgresql,2,0,0,Database Administrator,1,Database Administrator;Data Engineer;Backend Developer;AI Engineer;Automation Engineer,7.503
+R18,ros;arduino;c++,arduino;c++;ros,3,0,0,Robotics Engineer,1,Robotics Engineer;IoT Developer;Software Developer;Mobile App Developer;Embedded Systems Engineer,8.133
+R19,solidworks;fusion 360,fusion 360;solidworks,2,0,0,Mechanical Design Engineer,1,Mechanical Design Engineer;AI Engineer;Automation Engineer;BIM Engineer;Backend Developer,7.279
+R20,siem;linux,linux;siem,2,0,0,Cybersecurity Analyst,1,Cybersecurity Analyst;Technical Support Engineer;Cloud Engineer;DevOps Engineer;Site Reliability Engineer,7.035
+R21,,,0,0,0,,,,0.513
+R22,,python;sql,0,2,0,,,,0.59
+R23,rust;go,,0,0,2,,,,0.343

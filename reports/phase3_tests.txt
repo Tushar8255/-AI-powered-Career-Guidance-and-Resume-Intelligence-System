@@ -1,0 +1,19 @@
+test_aliases (test_phase2.Phase2Tests.test_aliases) ... ok
+test_boundaries (test_phase2.Phase2Tests.test_boundaries) ... ok
+test_invalid (test_phase2.Phase2Tests.test_invalid) ... ok
+test_missing (test_phase2.Phase2Tests.test_missing) ... ok
+test_pdf (test_phase2.Phase2Tests.test_pdf) ... ok
+test_sections (test_phase2.Phase2Tests.test_sections) ... ok
+test_tokens (test_phase2.Phase2Tests.test_tokens) ... ok
+test_empty (test_phase3.Phase3Tests.test_empty) ... ok
+test_inferred (test_phase3.Phase3Tests.test_inferred) ... ok
+test_no_skills (test_phase3.Phase3Tests.test_no_skills) ... ok
+test_ranking (test_phase3.Phase3Tests.test_ranking) ... ok
+test_read (test_phase3.Phase3Tests.test_read) ... ok
+test_required_preferred (test_phase3.Phase3Tests.test_required_preferred) ... ok
+test_save (test_phase3.Phase3Tests.test_save) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.034s
+
+OK

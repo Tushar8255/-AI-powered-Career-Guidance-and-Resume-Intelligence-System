@@ -1,0 +1,43 @@
+{
+  "education": [
+    "B.Tech in Computer Science (sample qualification), 2022\u20132026"
+  ],
+  "technical_skills": [
+    "git",
+    "machine learning",
+    "nlp",
+    "numpy",
+    "pandas",
+    "python",
+    "scikit-learn",
+    "sql"
+  ],
+  "certifications": [
+    "Introductory Machine Learning course (sample entry)"
+  ],
+  "projects": [
+    "Student Performance Prediction: built a classification project using Python and Scikit-learn.",
+    "Resume Skill Analyzer: extracted keywords from text and compared them with role descriptions."
+  ],
+  "work_experience": [],
+  "professional_interests": [
+    "Data science, machine learning, and natural language processing."
+  ],
+  "keywords": [
+    "machine",
+    "learning",
+    "science",
+    "sample",
+    "python",
+    "scikit-learn",
+    "b.tech",
+    "computer",
+    "qualification",
+    "2022",
+    "2026",
+    "git",
+    "nlp",
+    "numpy",
+    "pandas"
+  ]
+}

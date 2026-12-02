@@ -1,0 +1,89 @@
+test_aliases (test_phase2.Phase2Tests.test_aliases) ... ok
+test_boundaries (test_phase2.Phase2Tests.test_boundaries) ... ok
+test_invalid (test_phase2.Phase2Tests.test_invalid) ... ok
+test_missing (test_phase2.Phase2Tests.test_missing) ... ok
+test_pdf (test_phase2.Phase2Tests.test_pdf) ... ok
+test_sections (test_phase2.Phase2Tests.test_sections) ... ok
+test_tokens (test_phase2.Phase2Tests.test_tokens) ... ok
+test_empty (test_phase3.Phase3Tests.test_empty) ... ok
+test_inferred (test_phase3.Phase3Tests.test_inferred) ... ok
+test_no_skills (test_phase3.Phase3Tests.test_no_skills) ... ok
+test_ranking (test_phase3.Phase3Tests.test_ranking) ... ok
+test_read (test_phase3.Phase3Tests.test_read) ... ok
+test_required_preferred (test_phase3.Phase3Tests.test_required_preferred) ... ok
+test_save (test_phase3.Phase3Tests.test_save) ... ok
+test_api_error (test_phase4.Phase4Tests.test_api_error) ... ok
+test_consent (test_phase4.Phase4Tests.test_consent) ... ok
+test_email_redaction (test_phase4.Phase4Tests.test_email_redaction) ... ok
+test_empty_response (test_phase4.Phase4Tests.test_empty_response) ... ok
+test_invalid_task (test_phase4.Phase4Tests.test_invalid_task) ... ok
+test_missing_key (test_phase4.Phase4Tests.test_missing_key) ... ok
+test_mock_response (test_phase4.Phase4Tests.test_mock_response) ... ok
+test_project_data_isolation (test_phase4.Phase4Tests.test_project_data_isolation) ... ok
+test_prompt (test_phase4.Phase4Tests.test_prompt) ... ok
+test_summary_context (test_phase4.Phase4Tests.test_summary_context) ... ok
+test_fallback (test_phase5.Phase5Tests.test_fallback) ... ok
+test_memory (test_phase5.Phase5Tests.test_memory) ... ok
+test_metrics (test_phase5.Phase5Tests.test_metrics) ... ok
+test_quota_no_retry (test_phase5.Phase5Tests.test_quota_no_retry) ... ok
+test_retry (test_phase5.Phase5Tests.test_retry) ... ok
+
+----------------------------------------------------------------------
+Ran 29 tests in 0.052s
+
+OK
+
+AI features send extracted profile fields and your questions to Google Gemini. Basic redaction is not complete anonymization. Use fictional data or review consent before proceeding.
+AI processing declined. Local analysis remains available.
+Temporary AI failure. Retrying...
+Trying fallback Gemini model...
+
+AI features send extracted profile fields and your questions to Google Gemini. Basic redaction is not complete anonymization. Use fictional data or review consent before proceeding.
+
+========== AI CAREER ASSISTANT ==========
+1. Resume improvements
+2. Professional summary
+3. Rewrite projects
+4. Career learning roadmap
+5. Skill recommendations
+6. Career chatbot
+0. Exit
+
+
+Career chatbot started.
+Type /back to return to the menu.
+Type /clear to reset conversation history.
+
+Generating AI response...
+
+
+AI: answer
+
+Generating AI response...
+
+
+AI Error: temporary
+Conversation history retained.
+
+Generating AI response...
+
+
+AI: answer
+Conversation history cleared.
+
+Generating AI response...
+
+
+AI: answer
+
+========== AI CAREER ASSISTANT ==========
+1. Resume improvements
+2. Professional summary
+3. Rewrite projects
+4. Career learning roadmap
+5. Skill recommendations
+6. Career chatbot
+0. Exit
+
+Career assistant closed.
+Temporary AI failure. Retrying...

@@ -1,0 +1,101 @@
+[
+  {
+    "id": "J01",
+    "resume_id": "R01",
+    "text": "Role: Evaluation role\nRequired skills: Excel, SQL, Python, Power BI",
+    "required": [
+      "excel",
+      "sql",
+      "python",
+      "power bi"
+    ],
+    "missing": [
+      "python"
+    ]
+  },
+  {
+    "id": "J02",
+    "resume_id": "R05",
+    "text": "Role: Evaluation role\nRequired skills: C, STM32, UART, I2C",
+    "required": [
+      "c",
+      "stm32",
+      "uart",
+      "i2c"
+    ],
+    "missing": [
+      "i2c"
+    ]
+  },
+  {
+    "id": "J03",
+    "resume_id": "R04",
+    "text": "Role: Evaluation role\nRequired skills: HTML, CSS, React",
+    "required": [
+      "html",
+      "css",
+      "react"
+    ],
+    "missing": [
+      "react"
+    ]
+  },
+  {
+    "id": "J04",
+    "resume_id": "R09",
+    "text": "Role: Evaluation role\nRequired skills: Docker, Kubernetes, Terraform",
+    "required": [
+      "docker",
+      "kubernetes",
+      "terraform"
+    ],
+    "missing": [
+      "terraform"
+    ]
+  },
+  {
+    "id": "J05",
+    "resume_id": "R07",
+    "text": "Role: Evaluation role\nRequired skills: ETABS, Revit",
+    "required": [
+      "etabs",
+      "revit"
+    ],
+    "missing": [
+      "revit"
+    ]
+  },
+  {
+    "id": "J06",
+    "resume_id": "R21",
+    "text": "Role: Evaluation role\nRequired skills: Python, SQL",
+    "required": [
+      "python",
+      "sql"
+    ],
+    "missing": [
+      "python",
+      "sql"
+    ]
+  },
+  {
+    "id": "J07",
+    "resume_id": "R02",
+    "text": "Role: Evaluation role\nRequired skills: Python, Git",
+    "required": [
+      "python",
+      "git"
+    ],
+    "missing": []
+  },
+  {
+    "id": "J08",
+    "resume_id": "R23",
+    "text": "Role: Evaluation role\nRequired skills: Rust, Go",
+    "required": [
+      "rust",
+      "go"
+    ],
+    "missing": []
+  }
+]

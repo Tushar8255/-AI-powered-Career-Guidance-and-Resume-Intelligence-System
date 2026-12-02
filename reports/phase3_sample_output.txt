@@ -1,0 +1,65 @@
+
+===== EXTRACTED CANDIDATE PROFILE =====
+
+Education:
+  - B.Tech in Computer Science (sample qualification), 2022–2026
+
+Technical Skills:
+  - git
+  - machine learning
+  - nlp
+  - numpy
+  - pandas
+  - python
+  - scikit-learn
+  - sql
+
+Certifications:
+  - Introductory Machine Learning course (sample entry)
+
+Projects:
+  - Student Performance Prediction: built a classification project using Python and Scikit-learn.
+  - Resume Skill Analyzer: extracted keywords from text and compared them with role descriptions.
+
+Work Experience:
+  - Not identified
+
+Professional Interests:
+  - Data science, machine learning, and natural language processing.
+
+Keywords:
+  - machine
+  - learning
+  - science
+  - sample
+  - python
+  - scikit-learn
+  - b.tech
+  - computer
+  - qualification
+  - 2022
+  - 2026
+  - git
+  - nlp
+  - numpy
+  - pandas
+
+===== CAREER RECOMMENDATIONS =====
+                     role  similarity_percent  skill_coverage_percent
+Machine Learning Engineer               46.63                   66.67
+             NLP Engineer               44.89                   60.00
+              AI Engineer               27.91                   40.00
+           Data Scientist               27.44                   83.33
+        Research Engineer               24.38                   40.00
+
+===== JOB MATCHING AND SKILL-GAP REPORT =====
+Target Role: Junior Data Analyst
+Cosine Similarity Percent: 3.83
+Required Skills: data visualization, excel, pandas, power bi, python, sql
+Matching Skills: pandas, python, sql
+Missing Skills: data visualization, excel, power bi
+Preferred Skills: statistics, teamwork
+Missing Preferred Skills: statistics, teamwork
+Skill Coverage Percent: 50.0
+Requirements Inferred: False
+Learning Suggestions: Learn data visualization and demonstrate it in a small practical project., Learn excel and demonstrate it in a small practical project., Learn power bi and demonstrate it in a small practical project.

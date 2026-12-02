@@ -1,0 +1,12 @@
+test_aliases (test_phase2.Phase2Tests.test_aliases) ... ok
+test_boundaries (test_phase2.Phase2Tests.test_boundaries) ... ok
+test_invalid (test_phase2.Phase2Tests.test_invalid) ... ok
+test_missing (test_phase2.Phase2Tests.test_missing) ... ok
+test_pdf (test_phase2.Phase2Tests.test_pdf) ... ok
+test_sections (test_phase2.Phase2Tests.test_sections) ... ok
+test_tokens (test_phase2.Phase2Tests.test_tokens) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.016s
+
+OK
