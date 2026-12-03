@@ -86,6 +86,11 @@ The included user-run synthetic evaluation contains 23 resume excerpts, 20 ranki
 ## Internship report
 
 [Download the project report (PDF)](reports/Internship_Project_Report_Tushar_Gulbake.pdf)
+## Project Demonstration
+
+Watch the demonstration of the AI-Powered Career Guidance and Resume Intelligence System.
+
+[▶ Watch Project Demo on YouTube](https://youtu.be/ABidMfHMTIk)
 
 ## Privacy and limitations
 
